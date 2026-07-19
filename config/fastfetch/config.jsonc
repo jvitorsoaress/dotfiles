@@ -1,0 +1,50 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "kitty",
+    "source": "/home/jvitorsoares/Pictures/Fastfetch/tensura.png",
+    "width": 30
+  },
+  "modules": [
+    "title",
+    "separator",
+
+    "os",
+    //"host",
+    "kernel",
+    "uptime",
+    "packages",
+    "shell",
+    
+    //"break",  
+
+    //"display",
+    //"de",
+    //"wm",
+    //"theme",
+    //"icons",
+    //"font",
+    //"cursor",
+    
+    "break",
+
+    "cpu",
+    "gpu",
+    "memory",
+    //"swap",
+    "disk",
+    "battery",
+   
+    "break",
+
+    "terminal",    
+    //"terminalfont",
+    //"localtip",
+    //"locale",
+    "de",
+
+    "break",    
+
+    "colors"
+  ]
+}
