@@ -1,0 +1,36 @@
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+id_ecdsa*
+.ssh/
+.gnupg/
+.netrc
+.git-credentials
+credentials*
+*.kdbx
+
+# Shell history
+.bash_history
+.zsh_history
+.zhistory
+.python_history
+.node_repl_history
+.lesshst
+.viminfo
+
+# Local overrides (keep machine-specific secrets here)
+*.local
+.bashrc.d/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~

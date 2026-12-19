@@ -110,15 +110,14 @@ Projects() {
   cd ~/projects
 }
 
-# neofetch
+# fastfetch
 clear() {
   command clear
-  neofetch
+  fastfetch
 }
-alias neofetch='neofetch'
 
-neofetch
+fastfetch
 
 
-# Load Angular CLI autocompletion.
-source <(ng completion script)
+# Load Angular CLI autocompletion (only if ng is installed).
+command -v ng >/dev/null && source <(ng completion script)
